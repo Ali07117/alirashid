@@ -46,8 +46,8 @@ function Home() {
             <a className='email-text text-[--secondry]' href="mailto:alirashiddev@gmail.com">alirashiddev@gmail.com</a>
             <p className='number-text text-[--secondry]'>+923267751511</p>
             <span className='social-box'>
-            <a className='text-[--secondry] ' href="">Instagram,</a>
-            <a className='text-[--secondry] ' href=""> Linkedin</a>
+            {/* <a className='text-[--secondry] ' href="">Instagram,</a> */}
+            {/* <a className='text-[--secondry] ' href=""> Linkedin</a> */}
             </span>
         </div>
       </div>
@@ -73,8 +73,8 @@ function Home() {
             <a className='email-text text-[--secondry]' href="mailto:alirashiddev@gmail.com">alirashiddev@gmail.com</a>
             <p className='number-text text-[--secondry]'>+923267751511</p>
             <span className='social-box'>
-            <a className='text-[--secondry] ' href="">Instagram,</a>
-            <a className='text-[--secondry] ' href=""> Linkedin</a>
+            {/* <a className='text-[--secondry] ' href="">Instagram,</a> */}
+            {/* <a className='text-[--secondry] ' href=""> Linkedin</a> */}
             </span>
         </span>
       </div>
