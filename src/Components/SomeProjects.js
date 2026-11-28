@@ -6,7 +6,7 @@ function SomeProjects() {
         <div className='min-h-[400px] -bg-[red] pt-[40px] some-projects-container bg-[--secondry] w-[100%] px-[100px] leading-[60px] flex'>
     <div className='some-projects-container-left h-[100%] w-[50%] flex items-center'>
     <span>
-      <h1 className='some-projects-para font-[600] text-[60px] text-[--primary-text]'>SOME OF THE</h1>
+      <h1 className='some-projects-para font-[600] text-[60px] text-[--primary-text]'>SOME OF dddTHE</h1>
       <h1 className='some-projects-para font-[600] text-[60px] text-[--primary-text]'>MOST IMPRESSIVE</h1>
       <h1 className='some-projects-para font-[600] text-[60px] text-[--primary-text]'>PROJECTS I HAVE</h1>
       <h1 className='some-projects-para font-[600] text-[60px] text-[--primary-text]'>WORKED</h1>

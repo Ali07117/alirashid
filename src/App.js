@@ -14,6 +14,7 @@ import SomeProjects from './Components/SomeProjects';
 import Footer from './Pages/Footer';
 import LocomotiveScroll from 'locomotive-scroll';
 import Skill from './Pages/Skill';
+// import ZongCoverage from './Pages/ZongCoverage';
 gsap.registerPlugin(ScrollTrigger)
 function App() {
   useEffect(() => {
@@ -390,6 +391,7 @@ function App() {
     <Expect/>
     <SomeProjects/>
     <Projects/>
+    {/* <ZongCoverage/> */}
     <Skill/>
     <Footer/>
     </div>
